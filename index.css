@@ -1,0 +1,17 @@
+
+@import "tailwindcss";
+@plugin "daisyui";
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  min-width: 320px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
